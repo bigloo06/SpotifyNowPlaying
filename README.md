@@ -44,7 +44,3 @@ The result is `dist\SpotifyNowPlaying.exe`, a single file with no console window
 - **Nothing appears:** run `python main.py` from a Command Prompt so errors stay visible. The widget has no title bar and isn't in the taskbar, so try Alt+Tab.
 - **"No module named ..."**: install with `python -m pip install -r requirements.txt` so the packages go into the same Python you run.
 - **Shows "Spotify not running":** make sure the Spotify desktop app is open.
-
-## License
-
-MIT, see [LICENSE](LICENSE).
